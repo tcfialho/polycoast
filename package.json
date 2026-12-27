@@ -1,0 +1,14 @@
+{
+  "name": "polycoast",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ver": "node servir.mjs pronto 8080",
+    "editar": "node servir.mjs fonte 8081",
+    "verifica": "node ferramentas/verifica.mjs",
+    "formata": "node ferramentas/formata.mjs",
+    "montar": "node ferramentas/verifica.mjs && node montar.mjs"
+  },
+  "devDependencies": { "acorn": "^8.14.0", "esbuild": "0.28.2", "eslint-scope": "^8.2.0", "prettier": "^3.8.0" }
+}

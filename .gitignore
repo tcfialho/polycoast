@@ -1,0 +1,6 @@
+node_modules/
+pronto/
+th/
+testes/.igual/
+.claude/worktrees/
+__pycache__/
